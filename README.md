@@ -8,3 +8,5 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 
 
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
+
+Salut c'était bien Lille :) ?
