@@ -8,6 +8,8 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 <<<<<<< HEAD
 bonjour 
 =======
+
+Salut c'était bien Lille :) ?
 >>>>>>> 5ea1ddc0a59c68932edd4e50a6f0b1e7de3e7ebb
 
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
